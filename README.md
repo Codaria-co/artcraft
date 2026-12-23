@@ -66,6 +66,7 @@ Each app skill includes tested workflows, the gotchas found while testing, task 
 - **Overlapping generic skills.** If you also have generic document skills installed (for example `xlsx`, `docx`, `pptx`, `pdf`), Claude may pick one of those for spreadsheet or Word tasks. To use the Crafting Apps instead, name the app ("with GridCraft…") or disable the overlapping skills.
 - **Windows.** Use PowerShell 7 (`pwsh`). Windows PowerShell 5.1 strips the quotes inside JSON arguments.
 - **Known CLI issues.** Issues found while building this plugin are listed in [`docs/upstream-cli-issues.md`](docs/upstream-cli-issues.md).
+- **Security scanners.** SkillSpector findings reviewed as false positives are explained in [`docs/security-scan-findings.md`](docs/security-scan-findings.md).
 
 ## Maintaining
 
